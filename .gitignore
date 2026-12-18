@@ -17,12 +17,6 @@ Saved/
 *.xcodeproj/
 *.xcworkspace/
 
-# Build artifacts
-*.dll
-*.so
-*.dylib
-*.app
-
 # OS files
 .DS_Store
 Thumbs.db
