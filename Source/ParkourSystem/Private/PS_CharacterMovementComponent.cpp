@@ -210,7 +210,7 @@ void UPS_CharacterMovementComponent::SprintReleased()
 
 void UPS_CharacterMovementComponent::CrouchPressed()
 {
-	bWantsToCrouch = ~bWantsToCrouch;
+	bWantsToCrouch = !bWantsToCrouch;
 }
 
 bool UPS_CharacterMovementComponent::IsCustomMovementMode(ECustomMovementMode InCustomMovementMode) const
